@@ -1,0 +1,14 @@
+{
+  "name": "md-design",
+  "version": "1.0.0",
+  "description": "MD Design landing page",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
